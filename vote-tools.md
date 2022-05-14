@@ -8,4 +8,11 @@
 
 //*[@id="inside_1673812720"]/div
 
-找到inside_1673812720
+4 按照上面的举例方法，去找对应的元素，例如那个红心
+
+![5(J345US30(4XEZ{CK`F 7J](https://user-images.githubusercontent.com/2004037/168415868-9b205d61-e0da-4766-a94e-1c0213679620.png)
+
+
+找到id="inside_7996662488"
+
+
